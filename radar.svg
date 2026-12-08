@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="Radar com a maturidade atual e a maturidade alvo nas seis funções do NIST CSF 2.0" width="960" height="760" viewBox="0 0 960 760">
+<polygon points="480.0,315.0 536.3,347.5 536.3,412.5 480.0,445.0 423.7,412.5 423.7,347.5" fill="none" stroke="#D6CFC1" stroke-width="1.5"/>
+<polygon points="480.0,250.0 592.6,315.0 592.6,445.0 480.0,510.0 367.4,445.0 367.4,315.0" fill="none" stroke="#D6CFC1" stroke-width="1.5"/>
+<polygon points="480.0,185.0 648.9,282.5 648.9,477.5 480.0,575.0 311.1,477.5 311.1,282.5" fill="none" stroke="#D6CFC1" stroke-width="1.5"/>
+<polygon points="480.0,120.0 705.2,250.0 705.2,510.0 480.0,640.0 254.8,510.0 254.8,250.0" fill="none" stroke="#D6CFC1" stroke-width="1.5"/>
+<line x1="480" y1="380" x2="480.0" y2="120.0" stroke="#D6CFC1" stroke-width="1.5"/>
+<line x1="480" y1="380" x2="705.2" y2="250.0" stroke="#D6CFC1" stroke-width="1.5"/>
+<line x1="480" y1="380" x2="705.2" y2="510.0" stroke="#D6CFC1" stroke-width="1.5"/>
+<line x1="480" y1="380" x2="480.0" y2="640.0" stroke="#D6CFC1" stroke-width="1.5"/>
+<line x1="480" y1="380" x2="254.8" y2="510.0" stroke="#D6CFC1" stroke-width="1.5"/>
+<line x1="480" y1="380" x2="254.8" y2="250.0" stroke="#D6CFC1" stroke-width="1.5"/>
+<polygon points="480.0,195.8 630.1,293.3 648.9,477.5 480.0,542.5 325.2,469.4 339.3,298.8" fill="none" stroke="#8A5A2E" stroke-width="4" stroke-dasharray="12 8"/>
+<polygon points="480.0,315.0 555.1,336.7 570.1,432.0 480.0,412.5 409.6,420.6 451.9,363.8" fill="#1E3348" fill-opacity="0.35" stroke="#1E3348" stroke-width="4"/>
+<text x="480.0" y="90.0" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#0F1B2A">Governar</text>
+<text x="738.9" y="239.5" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#0F1B2A">Identificar</text>
+<text x="738.9" y="538.5" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#0F1B2A">Proteger</text>
+<text x="480.0" y="688.0" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#0F1B2A">Detectar</text>
+<text x="221.1" y="538.5" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#0F1B2A">Responder</text>
+<text x="221.1" y="239.5" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600" fill="#0F1B2A">Recuperar</text>
+<text x="488.0" y="309.0" font-family="IBM Plex Mono, monospace" font-size="31" fill="#5B6876">1</text>
+<text x="488.0" y="244.0" font-family="IBM Plex Mono, monospace" font-size="31" fill="#5B6876">2</text>
+<text x="488.0" y="179.0" font-family="IBM Plex Mono, monospace" font-size="31" fill="#5B6876">3</text>
+</svg>
