@@ -1,0 +1,23 @@
+funcao,categoria,nome,atual,alvo,evidencia
+Governar,GV.OC,Contexto organizacional,2,3,Conhece clientes e obrigações legais como a LGPD mas nada está documentado
+Governar,GV.RM,Estratégia de gestão de riscos,1,3,Não há apetite de risco nem método definido
+Governar,GV.RR,Papéis e responsabilidades,1,3,Ninguém é formalmente responsável por segurança; a TI acumula a função
+Governar,GV.PO,Políticas,1,3,Existem só regras informais de uso
+Governar,GV.OV,Supervisão,0,2,A diretoria não acompanha nenhum indicador de segurança
+Governar,GV.SC,Riscos da cadeia de suprimentos,1,3,Fornecedores têm acesso a sistemas sem avaliação prévia
+Identificar,ID.AM,Gestão de ativos,2,3,Há inventário de equipamentos mas não de dados
+Identificar,ID.RA,Avaliação de riscos,1,3,Nunca foi feita uma avaliação de riscos formal
+Identificar,ID.IM,Melhoria,1,2,Problemas passados não geram lições registradas
+Proteger,PR.AA,Identidade e controle de acesso,1,3,A revisão de acessos encontrou 16 problemas em 39 acessos
+Proteger,PR.AT,Conscientização e treinamento,1,3,Não há treinamento contra phishing
+Proteger,PR.DS,Segurança dos dados,2,3,Backup diário existe mas a restauração nunca foi testada
+Proteger,PR.PS,Segurança das plataformas,2,3,Notebooks se atualizam sozinhos; o servidor do canteiro não
+Proteger,PR.IR,Resiliência da infraestrutura,2,3,Escritório e visitantes usam a mesma rede sem segmentação
+Detectar,DE.CM,Monitoramento contínuo,1,3,Os registros existem mas ninguém os analisa
+Detectar,DE.AE,Análise de eventos adversos,0,2,Não há processo para analisar alertas
+Responder,RS.MA,Gestão de incidentes,1,3,Não existe plano de resposta a incidentes
+Responder,RS.AN,Análise de incidentes,1,2,Não há procedimento para preservar evidências
+Responder,RS.CO,Comunicação da resposta,1,3,A empresa não conhece o prazo de comunicação à ANPD
+Responder,RS.MI,Mitigação de incidentes,2,3,A TI isola a máquina infectada quando percebe o problema
+Recuperar,RC.RP,Execução do plano de recuperação,1,3,Não há plano de recuperação nem teste de restauração
+Recuperar,RC.CO,Comunicação da recuperação,0,2,Não há plano para comunicar clientes e parceiros durante a recuperação
